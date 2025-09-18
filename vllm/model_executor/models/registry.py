@@ -170,6 +170,7 @@ _CROSS_ENCODER_MODELS = {
 
 _MULTIMODAL_MODELS = {
     # [Decoder-only]
+    "ARC_Qwen2_5_VL_VideoForConditionalGeneration": ("arc_qwen2_5_vl_video", "ARC_Qwen2_5_VL_VideoForConditionalGeneration"),  # noqa: E501
     "AriaForConditionalGeneration": ("aria", "AriaForConditionalGeneration"),
     "AyaVisionForConditionalGeneration": ("aya_vision", "AyaVisionForConditionalGeneration"),  # noqa: E501
     "Blip2ForConditionalGeneration": ("blip2", "Blip2ForConditionalGeneration"),
